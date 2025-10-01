@@ -21,6 +21,9 @@ class Settings(BaseSettings):
         if self.EMAIL_PROVIDER == "naver":
             self.EMAIL_HOST = "smtp.naver.com"
             self.EMAIL_PORT = 587
+        elif self.EMAIL_PROVIDER == "icloud":
+            self.EMAIL_HOST = "smtp.mail.me.com"
+            self.EMAIL_PORT = 587
         elif self.EMAIL_PROVIDER == "gmail":
             self.EMAIL_HOST = "smtp.gmail.com"
             self.EMAIL_PORT = 587
@@ -31,3 +34,5 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+
+# eiofjaoewijf
